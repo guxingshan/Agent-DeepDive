@@ -1,0 +1,13 @@
+# 环境变量与密钥（绝对不能上传）
+.env
+*.env
+
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE 配置文件
+.vscode/
+.idea/
